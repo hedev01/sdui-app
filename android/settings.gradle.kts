@@ -10,6 +10,9 @@ pluginManagement {
     includeBuild("$flutterSdkPath/packages/flutter_tools/gradle")
 
     repositories {
+    //    maven { url = uri("https://mirrors.tencent.com/maven/google/") }
+    //    maven { url = uri("https://mirrors.tencent.com/maven/central/") }
+    //    maven { url = uri("https://mirrors.tencent.com/maven/gradle-plugin/") }
         google()
         mavenCentral()
         gradlePluginPortal()

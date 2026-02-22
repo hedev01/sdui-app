@@ -14,7 +14,7 @@ class LoginScreenModel extends LoginScreenEntity {
 }
 
 class ComponentModel extends Component {
-  ComponentModel({required super.type, super.value, super.title, super.action});
+  ComponentModel({required super.type, super.value, super.title, super.action,super.size,super.color,super.fontFamily,super.align,super.prefixIcon,super.suffixIcon});
 
   factory ComponentModel.fromJson(Map<String, dynamic> json) {
     return ComponentModel(
@@ -22,6 +22,12 @@ class ComponentModel extends Component {
       value: json['value'],
       title: json['title'],
       action: json['action'],
+      size: json['size'],
+      color: json['color'],
+      fontFamily: json['fontFamily'],
+      align: json['align'],
+      prefixIcon: json['prefixIcon'],
+      suffixIcon: json['suffixIcon']
     );
   }
 }
